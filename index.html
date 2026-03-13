@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>EarthSystem OS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="iphone-frame">
+        <div class="dynamic-island"></div>
+        <div class="side-button"></div>
+        
+        <main id="screen-home" class="app-screen active">
+            <header class="status-header">
+                <div class="clock" id="live-clock">12:00</div>
+                <div class="status-icons">📶 🔋</div>
+            </header>
+
+            <section class="welcome-area">
+                <p class="date-label" id="current-date">FRIDAY, MARCH 13</p>
+                <h1>Nathan pogi</h1>
+                <div class="search-bar">🔍 Search Earth datasets...</div>
+            </section>
+
+            <div class="hero-visual">
+                <div class="earth-container">
+                    <div class="atmosphere-layer"></div>
+                    <div class="earth-sphere"></div>
+                </div>
+                <div class="global-metrics">
+                    <div class="mini-stat"><span>TEMP</span><strong>+1.2°C</strong></div>
+                    <div class="mini-stat"><span>CO2</span><strong>421ppm</strong></div>
+                </div>
+            </div>
+
+            <nav class="system-grid">
+                <div class="card" onclick="ui.navigateTo('geosphere')" style="--theme: #ff9f43">
+                    <div class="card-icon">🌋</div>
+                    <h3>Geosphere</h3>
+                    <p>Tectonics & Crust</p>
+                </div>
+                <div class="card" onclick="ui.navigateTo('hydrosphere')" style="--theme: #00d2ff">
+                    <div class="card-icon">🌊</div>
+                    <h3>Hydrosphere</h3>
+                    <p>Oceanic Cycles</p>
+                </div>
+                <div class="card" onclick="ui.navigateTo('atmosphere')" style="--theme: #a29bfe">
+                    <div class="card-icon">☁️</div>
+                    <h3>Atmosphere</h3>
+                    <p>Gas Composition</p>
+                </div>
+                <div class="card" onclick="ui.navigateTo('biosphere')" style="--theme: #55efc4">
+                    <div class="card-icon">🍃</div>
+                    <h3>Biosphere</h3>
+                    <p>Living Systems</p>
+                </div>
+            </nav>
+        </main>
+
+        <section id="screen-detail" class="app-screen">
+            <div class="detail-nav">
+                <button class="back-btn" onclick="ui.goBack()">← Back</button>
+                <h2 id="detail-title">System</h2>
+            </div>
+            
+            <div id="detail-body">
+                </div>
+
+            <div class="simulation-box">
+                <h4>Carbon Flux Prediction</h4>
+                <div class="sim-graph" id="graph-container">
+                    </div>
+                <input type="range" class="sim-slider" id="impact-slider" min="0" max="100" value="50">
+                <p class="sim-label">Simulation: Anthropogenic Impact</p>
+            </div>
+        </section>
+
+        <footer class="bottom-dock">
+            <div class="dock-item active" onclick="ui.goBack()">🌐</div>
+            <div class="dock-item">📊</div>
+            <div class="dock-item">📡</div>
+            <div class="dock-item">👤</div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
